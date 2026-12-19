@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@lencx/minke-harness-overlay",
+  "version": "0.11.0",
+  "canonicalId": "npm:@lencx/minke-harness-overlay@0.11.0",
+  "originRepo": "lencx/Minke",
+  "sourceDigest": "sha256:83b0757408f2da6990ac123cb60e9a70d96cb4db78ffd207a90a8adafaf731a7",
+  "candidateDigest": "sha256:6674d3856dbd90056f587eded99fea6a2726edb224e566a83e010b8a1721b25c",
+  "updatedAt": "2026-12-19T03:26:08.343Z"
+}

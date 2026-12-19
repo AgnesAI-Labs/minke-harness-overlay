@@ -1,0 +1,66 @@
+{
+  "name": "@lencx/minke-harness-overlay",
+  "version": "0.11.0",
+  "description": "免凭据 RSS 搜索能力：把 Minke 桌面覆盖层的 minke_web_search 工具转换为 AGH 社区插件，附端点校验工具与使用技能。",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "web-search",
+    "rss",
+    "credential-free",
+    "minke"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Minke 免凭据搜索",
+          "summary": "免凭据 RSS 搜索与端点校验：一次最多四条搜索词，返回去重后的标题、链接、摘要与发布时间。",
+          "description": "把 Minke 覆盖层的免凭据 RSS 搜索转换为 AGH 社区插件：minke_web_search 提供有界搜索（响应 ≤ 512 KiB、超时 15 秒、最多 3 次重定向、解析最多 50 条来源），minke_search_endpoint_check 校验端点协议、凭据与模式并复述限制；随包提供使用与边界说明技能。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Minke 免凭据搜索",
+              "summary": "免凭据 RSS 搜索与端点校验：一次最多四条搜索词，返回去重后的标题、链接、摘要与发布时间。",
+              "description": "把 Minke 覆盖层的免凭据 RSS 搜索转换为 AGH 社区插件：minke_web_search 提供有界搜索（响应 ≤ 512 KiB、超时 15 秒、最多 3 次重定向、解析最多 50 条来源），minke_search_endpoint_check 校验端点协议、凭据与模式并复述限制；随包提供使用与边界说明技能。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Minke 免凭据搜索",
+      "summary": "免凭据 RSS 搜索与端点校验：一次最多四条搜索词，返回去重后的标题、链接、摘要与发布时间。",
+      "description": "把 Minke 覆盖层的免凭据 RSS 搜索转换为 AGH 社区插件：minke_web_search 提供有界搜索（响应 ≤ 512 KiB、超时 15 秒、最多 3 次重定向、解析最多 50 条来源），minke_search_endpoint_check 校验端点协议、凭据与模式并复述限制；随包提供使用与边界说明技能。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Minke 免凭据搜索",
+          "summary": "免凭据 RSS 搜索与端点校验：一次最多四条搜索词，返回去重后的标题、链接、摘要与发布时间。",
+          "description": "把 Minke 覆盖层的免凭据 RSS 搜索转换为 AGH 社区插件：minke_web_search 提供有界搜索（响应 ≤ 512 KiB、超时 15 秒、最多 3 次重定向、解析最多 50 条来源），minke_search_endpoint_check 校验端点协议、凭据与模式并复述限制；随包提供使用与边界说明技能。"
+        }
+      }
+    }
+  }
+}
